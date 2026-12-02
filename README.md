@@ -1,54 +1,25 @@
-<h1 align="center">Hi, I'm Tharuka Karunarathne</h1>
-
-<h3 align="center">
+<h1 align="center">Hi, I'm Tharuka Karunarathne</h1><h3 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=0F8FD9&center=true&vCenter=true&width=1000&lines=A+passionate+full-stack+developer+%26+UI%2FUX+enthusiast+from+Sri+Lanka;Exploring+AI%2C+agentic+applications%2C+and+modern+web+experiences;Building+clean%2C+scalable%2C+and+impactful+digital+products" alt="Typing SVG" />
-</h3>
-
-<div align="center">
+</h3><div align="center">
   <img src="as.gif" alt="Typing effect" width="1000">
 </div>
-
-<br>
-
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=tharukakaru&label=Profile%20Views&color=0e75b6&style=flat)
-![Followers](https://img.shields.io/github/followers/tharukakaru?label=Followers&style=flat&color=0e75b6)
-![Stars](https://img.shields.io/github/stars/tharukakaru?affiliations=OWNER%2CCOLLABORATOR&style=flat&color=0e75b6)
 
-</div>
-
----
-
-## About Me
-
-<img align="right" alt="girl coding" width="320" src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif">
-
-- Passionate about **full-stack development, UI/UX, AI, and agentic applications**
-- Always learning and experimenting with **modern frameworks, cloud tools, and intelligent systems**
-- I enjoy building products that are both **beautiful** and **useful**
-- 🇱🇰 Based in **Sri Lanka**
-- Reach me at **tharukakarunarathne60@gmail.com**
-
-<br clear="right"/>
-
----
-
-
-## What I’m Into
-
+</div>About Me
+<img align="right" alt="girl coding" width="320" src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif">- Passionate about full-stack development, UI/UX, AI, and agentic applications
+- Always learning and experimenting with modern frameworks, cloud tools, and intelligent systems
+- I enjoy building products that are both beautiful and useful
+- 🇱🇰 Based in Sri Lanka
+- Reach me at tharukakarunarathne60@gmail.com
+<br clear="right"/>What I’m Into
 <p align="center">
   <img src="https://img.shields.io/badge/Full%20Stack-Development-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/UI%2FUX-Design-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI-Agentic%20Apps-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cloud-Engineering-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open%20Source-Building-0f8fd9?style=for-the-badge" />
-</p>
-
----
-
-## Languages and Tools
-
+</p>Languages and Tools
 <p align="center">
   <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a>
   <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a>
@@ -152,33 +123,31 @@
   <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a>
   <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a>
   <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a>
-</p>
-
----
-
-## GitHub Stats
-
+  <a href="https://fastapi.tiangolo.com/"><img src="https://cdn.simpleicons.org/fastapi/0F8FD9" alt="FastAPI" height="40" /></a>
+  <a href="https://streamlit.io/"><img src="https://cdn.simpleicons.org/streamlit/0F8FD9" alt="Streamlit" height="40" /></a>
+  <a href="https://numpy.org/"><img src="https://cdn.simpleicons.org/numpy/0F8FD9" alt="NumPy" height="40" /></a>
+  <a href="https://sqlite.org/"><img src="https://cdn.simpleicons.org/sqlite/0F8FD9" alt="SQLite" height="40" /></a>
+  <a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama/0F8FD9" alt="Ollama" height="40" /></a>
+  <a href="https://huggingface.co/"><img src="https://cdn.simpleicons.org/huggingface/0F8FD9" alt="Hugging Face" height="40" /></a>
+  <a href="https://github.com/features/actions"><img src="https://cdn.simpleicons.org/githubactions/0F8FD9" alt="GitHub Actions" height="40" /></a>
+  <a href="https://docs.pydantic.dev/"><img src="https://cdn.simpleicons.org/pydantic/0F8FD9" alt="Pydantic" height="40" /></a>
+  <a href="https://github.com/QwenLM/Qwen2.5"><img src="https://img.shields.io/badge/Qwen-0f8fd9?style=flat-square" alt="Qwen" height="40" /></a>
+  <a href="https://www.sbert.net/"><img src="https://img.shields.io/badge/Sentence%20Transformers-0f8fd9?style=flat-square" alt="Sentence Transformers" height="40" /></a>
+  <a href="https://github.com/SYSTRAN/faster-whisper"><img src="https://img.shields.io/badge/Faster%20Whisper-0f8fd9?style=flat-square" alt="Faster Whisper" height="40" /></a>
+  <a href="https://github.com/PyAV-Org/PyAV"><img src="https://img.shields.io/badge/PyAV-0f8fd9?style=flat-square" alt="PyAV" height="40" /></a>
+  <a href="https://pypi.org/project/pyttsx3/"><img src="https://img.shields.io/badge/pyttsx3-0f8fd9?style=flat-square" alt="pyttsx3" height="40" /></a>
+  <a href="https://www.uvicorn.org/"><img src="https://img.shields.io/badge/Uvicorn-0f8fd9?style=flat-square" alt="Uvicorn" height="40" /></a>
+  <a href="https://learn.microsoft.com/powershell/"><img src="https://img.shields.io/badge/PowerShell-0f8fd9?style=flat-square" alt="PowerShell" height="40" /></a>
+</p>GitHub Stats
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=tharukakaru&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharukakaru&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
+</div><div align="center">
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=tharukakaru&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-## Contribution Graph
-
+</div>Contribution Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tharukakaru&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
-
----
-
-## Connect With Me
-
+  <img src="https://ghchart.rshah.org/0f8fd9/tharukakaru" alt="Contribution Graph" />
+</p>Connect With Me
 <p align="center">
   <a href="mailto:tharukakarunarathne60@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact%20Me-0f8fd9?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -189,18 +158,10 @@
   <a href="https://twitter.com/">
     <img src="https://img.shields.io/badge/Twitter-Follow-0f8fd9?style=for-the-badge&logo=twitter&logoColor=white" />
   </a>
-</p>
-
----
-
-<p align="center">
+</p><p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+profile+;Building+cool+things+with+code+;Designing+experiences+that+feel+alive+;Always+learning.+Always+creating." alt="motion text" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer&text=See%20You%20Again!&fontSize=28&fontColor=ffffff&animation=fadeIn" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="180" alt="laptop animation" />
 </p>
