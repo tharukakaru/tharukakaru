@@ -1,40 +1,78 @@
-<h1 align="center">Hi, I'm Tharuka Karunarathne</h1><h3 align="center">
+<h1 align="center">Hi, I'm Tharuka Karunarathne</h1>
+
+<h3 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=0F8FD9&center=true&vCenter=true&width=1000&lines=A+passionate+full-stack+developer+%26+UI%2FUX+enthusiast+from+Sri+Lanka;Exploring+AI%2C+agentic+applications%2C+and+modern+web+experiences;Building+clean%2C+scalable%2C+and+impactful+digital+products" alt="Typing SVG" />
-</h3><div align="center">
+</h3>
+
+<div align="center">
   <img src="as.gif" alt="Typing effect" width="1000">
 </div>
+
+<br>
+
 <div align="center">
 
+![Profile Views](https://komarev.com/ghpvc/?username=tharukakaru&label=Profile%20Views&color=0e75b6&style=flat)
+![Followers](https://img.shields.io/github/followers/tharukakaru?label=Followers&style=flat&color=0e75b6)
+![Stars](https://img.shields.io/github/stars/tharukakaru?affiliations=OWNER%2CCOLLABORATOR&style=flat&color=0e75b6)
 
-</div>About Me
-<img align="right" alt="girl coding" width="320" src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif">- Passionate about full-stack development, UI/UX, AI, and agentic applications
-- Always learning and experimenting with modern frameworks, cloud tools, and intelligent systems
-- I enjoy building products that are both beautiful and useful
-- 🇱🇰 Based in Sri Lanka
-- Reach me at tharukakarunarathne60@gmail.com
-<br clear="right"/>What I’m Into
+</div>
+
+---
+
+## About Me
+
+<img align="right" alt="girl coding" width="320" src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif">
+
+- Passionate about **full-stack development, UI/UX, AI, and agentic applications**
+- Always learning and experimenting with **modern frameworks, cloud tools, and intelligent systems**
+- I enjoy building products that are both **beautiful** and **useful**
+- Currently exploring **LLMs, RAG, conversational AI, and local inference**
+- Interested in **AI engineering, software architecture, and open-source development**
+- 🇱🇰 Based in **Sri Lanka**
+- Reach me at **tharukakarunarathne60@gmail.com**
+
+<br clear="right"/>
+
+---
+
+## What I’m Into
+
 <p align="center">
   <img src="https://img.shields.io/badge/Full%20Stack-Development-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/UI%2FUX-Design-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI-Agentic%20Apps-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cloud-Engineering-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open%20Source-Building-0f8fd9?style=for-the-badge" />
-</p>Featured AI Engineering Projects
+  <img src="https://img.shields.io/badge/LLM-Engineering-302b63?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-Intelligent%20Retrieval-0f8fd9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NLP-Language%20AI-302b63?style=for-the-badge" />
+</p>
+
+---
+
+## Featured AI Engineering Projects
+
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Portfolio-7%20Projects-0f8fd9?style=for-the-badge&logo=github&logoColor=white" alt="Seven AI projects" />
   <img src="https://img.shields.io/badge/Inference-Local-302b63?style=for-the-badge" alt="Local inference" />
   <img src="https://img.shields.io/badge/Development-Experimental-0f8fd9?style=for-the-badge" alt="Experimental" />
-</p>Project	Engineering focus	Release	CI
-Neural RAG Engine	Hybrid retrieval, PDF processing and local question answering		
-Autonomous AI Agents	Task planning, tool execution and SQLite history		
-Neural Voice Engine	Speech recognition, local conversation and system speech synthesis		
-LLM Evaluation Lab	Task scoring, latency and generation throughput		
-Vector Search Engine	Transformer embeddings and persistent cosine similarity indexing		
-Local AI Inference Server	FastAPI generation, chat and model discovery		
-Sinhala AI Toolkit	Unicode text analysis and experimental translation		
+</p>
 
+| Project | Engineering Focus | Release | CI |
+| --- | --- | --- | --- |
+| [Neural RAG Engine](https://github.com/tharukakaru/neural-rag-engine) | Hybrid retrieval, PDF processing and local question answering | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/neural-rag-engine/releases) | [![CI](https://github.com/tharukakaru/neural-rag-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/neural-rag-engine/actions) |
+| [Autonomous AI Agents](https://github.com/tharukakaru/autonomous-ai-agents) | Task planning, tool execution and SQLite history | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/autonomous-ai-agents/releases) | [![CI](https://github.com/tharukakaru/autonomous-ai-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/autonomous-ai-agents/actions) |
+| [Neural Voice Engine](https://github.com/tharukakaru/neural-voice-engine) | Speech recognition, conversational AI and system speech synthesis | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/neural-voice-engine/releases) | [![CI](https://github.com/tharukakaru/neural-voice-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/neural-voice-engine/actions) |
+| [LLM Evaluation Lab](https://github.com/tharukakaru/llm-evaluation-lab) | Model evaluation, latency and generation throughput | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/llm-evaluation-lab/releases) | [![CI](https://github.com/tharukakaru/llm-evaluation-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/llm-evaluation-lab/actions) |
+| [Vector Search Engine](https://github.com/tharukakaru/vector-search-engine) | Transformer embeddings and persistent cosine similarity indexing | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/vector-search-engine/releases) | [![CI](https://github.com/tharukakaru/vector-search-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/vector-search-engine/actions) |
+| [Local AI Inference Server](https://github.com/tharukakaru/local-ai-inference-server) | FastAPI generation, chat and model discovery | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/local-ai-inference-server/releases) | [![CI](https://github.com/tharukakaru/local-ai-inference-server/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/local-ai-inference-server/actions) |
+| [Sinhala AI Toolkit](https://github.com/tharukakaru/sinhala-ai-toolkit) | Unicode text analysis and experimental translation | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/sinhala-ai-toolkit/releases) | [![CI](https://github.com/tharukakaru/sinhala-ai-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/sinhala-ai-toolkit/actions) |
 
-Local AI Engineering Lab
+---
+
+## Local AI Engineering Lab
+
 ```mermaid
 flowchart LR
     A[Text / PDF / Audio] --> B[Preprocessing]
@@ -42,17 +80,41 @@ flowchart LR
     C --> D[Retrieval / Local LLM]
     D --> E[Response / Tool Execution]
     E --> F[Evaluation / Interface]
+
+    classDef blue fill:#152438,stroke:#0f8fd9,color:#ffffff
+    class A,B,C,D,E,F blue
 ```
+
 Conceptual overview of the workflows explored across my projects; not a single integrated deployed system.
+
+### Local LLM Benchmark
+
 <p align="center">
   <img src="https://img.shields.io/badge/Demo%20Accuracy-75%25-0f8fd9?style=for-the-badge" alt="75 percent on demo tasks" />
-  <img src="https://img.shields.io/badge/Mean%20Latency-102.39%20ms-302b63?style=for-the-badge" alt="Mean latency 102.39 ms" />
-  <img src="https://img.shields.io/badge/Generation-148.49%20tokens%2Fs-0f8fd9?style=for-the-badge" alt="148.49 tokens per second" />
+  <img src="https://img.shields.io/badge/Mean%20Latency-102.39%20ms-302b63?style=for-the-badge" alt="Mean latency" />
+  <img src="https://img.shields.io/badge/Generation-148.49%20tokens%2Fs-0f8fd9?style=for-the-badge" alt="Generation speed" />
+  <img src="https://img.shields.io/badge/Tasks%20Passed-6%2F8-302b63?style=for-the-badge" />
 </p>
-Measured in one local LLM Evaluation Lab run with Qwen 2.5 1.5B: 6 of 8 demonstration tasks passed. These are not general model accuracy or production performance claims.
-- Currently exploring: retrieval-augmented generation, agentic workflows, speech AI, model evaluation and Sinhala NLP.
-- Engineering interests: reproducible tests, local inference, usable interfaces and API design.
-Languages and Tools
+
+| Benchmark | Result |
+| --- | --- |
+| Model | Qwen 2.5 1.5B |
+| Inference Engine | Ollama |
+| Demonstration Tasks | 8 |
+| Tasks Passed | 6 |
+| Task Accuracy | 75% |
+| Average Response Latency | 102.39 ms |
+| Mean Generation Throughput | 148.49 tokens/sec |
+
+Measured in one local LLM Evaluation Lab run. These results represent a small demonstration benchmark, not general model accuracy or production performance.
+
+- Currently exploring retrieval-augmented generation, agentic workflows, speech AI, model evaluation and Sinhala NLP.
+- Engineering interests include reproducible tests, local inference, usable interfaces and API design.
+
+---
+
+## Languages and Tools
+
 <p align="center">
   <a href="https://aws.amazon.com/amplify/" target="_blank" rel="noreferrer"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a>
   <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a>
@@ -150,7 +212,7 @@ Languages and Tools
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
   <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
   <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-  <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a>
+  <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a>
   <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a>
   <a href="https://vuepress.vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/AliasIO/wappalyzer/master/src/drivers/webextension/images/icons/VuePress.svg" alt="vuepress" width="40" height="40"/> </a>
   <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a>
@@ -163,30 +225,67 @@ Languages and Tools
   <a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama/0F8FD9" alt="Ollama" height="40" /></a>
   <a href="https://huggingface.co/"><img src="https://cdn.simpleicons.org/huggingface/0F8FD9" alt="Hugging Face" height="40" /></a>
   <a href="https://github.com/features/actions"><img src="https://cdn.simpleicons.org/githubactions/0F8FD9" alt="GitHub Actions" height="40" /></a>
-  <a href="https://github.com/QwenLM/Qwen2.5"><img src="https://img.shields.io/badge/Qwen-0f8fd9?style=flat-square" alt="Qwen" height="40" /></a>
-  <a href="https://www.sbert.net/"><img src="https://img.shields.io/badge/Sentence%20Transformers-0f8fd9?style=flat-square" alt="Sentence Transformers" height="40" /></a>
-  <a href="https://github.com/SYSTRAN/faster-whisper"><img src="https://img.shields.io/badge/Faster%20Whisper-0f8fd9?style=flat-square" alt="Faster Whisper" height="40" /></a>
-  <a href="https://github.com/PyAV-Org/PyAV"><img src="https://img.shields.io/badge/PyAV-0f8fd9?style=flat-square" alt="PyAV" height="40" /></a>
-  <a href="https://pypi.org/project/pyttsx3/"><img src="https://img.shields.io/badge/pyttsx3-0f8fd9?style=flat-square" alt="pyttsx3" height="40" /></a>
-  <a href="https://www.uvicorn.org/"><img src="https://img.shields.io/badge/Uvicorn-0f8fd9?style=flat-square" alt="Uvicorn" height="40" /></a>
   <a href="https://docs.pydantic.dev/"><img src="https://cdn.simpleicons.org/pydantic/0F8FD9" alt="Pydantic" height="40" /></a>
-  <a href="https://learn.microsoft.com/powershell/"><img src="https://img.shields.io/badge/PowerShell-0f8fd9?style=flat-square" alt="PowerShell" height="40" /></a>
-</p>Engineering Focus
+</p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/RAG-Hybrid%20Retrieval-0f8fd9?style=for-the-badge" alt="Hybrid retrieval" />
-  <img src="https://img.shields.io/badge/Agents-Tool%20Execution-302b63?style=for-the-badge" alt="Agent tools" />
-  <img src="https://img.shields.io/badge/Voice-ASR%20%2B%20TTS-0f8fd9?style=for-the-badge" alt="Speech recognition and synthesis" />
-  <img src="https://img.shields.io/badge/NLP-Sinhala-302b63?style=for-the-badge" alt="Sinhala NLP" />
-</p>Area	Current project work
-AI systems	Local LLM inference, embeddings, retrieval and evaluation
-Software engineering	REST APIs, unit tests, CI and documentation
-User experience	Interactive dashboards and conversational interfaces
-Language technology	Unicode normalization, speech processing and experimental multilingual AI
+  <a href="https://github.com/QwenLM/Qwen2.5"><img src="https://img.shields.io/badge/Qwen-0f8fd9?style=for-the-badge" alt="Qwen" /></a>
+  <a href="https://www.sbert.net/"><img src="https://img.shields.io/badge/Sentence%20Transformers-302b63?style=for-the-badge" alt="Sentence Transformers" /></a>
+  <a href="https://github.com/SYSTRAN/faster-whisper"><img src="https://img.shields.io/badge/Faster%20Whisper-0f8fd9?style=for-the-badge" alt="Faster Whisper" /></a>
+  <a href="https://github.com/PyAV-Org/PyAV"><img src="https://img.shields.io/badge/PyAV-302b63?style=for-the-badge" alt="PyAV" /></a>
+  <a href="https://pypi.org/project/pyttsx3/"><img src="https://img.shields.io/badge/pyttsx3-0f8fd9?style=for-the-badge" alt="pyttsx3" /></a>
+  <a href="https://www.uvicorn.org/"><img src="https://img.shields.io/badge/Uvicorn-302b63?style=for-the-badge" alt="Uvicorn" /></a>
+  <a href="https://learn.microsoft.com/powershell/"><img src="https://img.shields.io/badge/PowerShell-0f8fd9?style=for-the-badge" alt="PowerShell" /></a>
+</p>
 
+---
 
-GitHub Stats
+## Engineering Focus
+
+<p align="center">
+  <img src="https://img.shields.io/badge/RAG-Hybrid%20Retrieval-0f8fd9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Agents-Tool%20Execution-302b63?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Voice-ASR%20%2B%20TTS-0f8fd9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NLP-Sinhala-302b63?style=for-the-badge"/>
+</p>
+
+<table>
+  <tr>
+    <th>Area</th>
+    <th>Current Project Work</th>
+  </tr>
+  <tr>
+    <td>AI Systems</td>
+    <td>Local LLM inference, embeddings, retrieval and evaluation</td>
+  </tr>
+  <tr>
+    <td>Software Engineering</td>
+    <td>REST APIs, automated testing, CI and documentation</td>
+  </tr>
+  <tr>
+    <td>User Experience</td>
+    <td>Interactive dashboards and conversational interfaces</td>
+  </tr>
+  <tr>
+    <td>Language Technology</td>
+    <td>Unicode normalization, Sinhala NLP, speech processing and experimental multilingual AI</td>
+  </tr>
+  <tr>
+    <td>Model Evaluation</td>
+    <td>Task accuracy, response latency, token throughput and structured output validation</td>
+  </tr>
+  <tr>
+    <td>Data Engineering</td>
+    <td>Document processing, semantic embeddings and persistent vector indexing</td>
+  </tr>
+</table>
+
+---
+
+## GitHub Stats
+
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tharukakaru&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Stats"/>
+  <img height="170" src="./profile/stats.svg" alt="GitHub Stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharukakaru&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </div>
 
@@ -194,7 +293,26 @@ GitHub Stats
   <img src="https://streak-stats.demolab.com?user=tharukakaru&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
 
-</p>Connect With Me
+---
+
+## GitHub Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub-YOLO-DA70D6?style=for-the-badge&logo=github&logoColor=white" alt="YOLO achievement"/>
+  <img src="https://img.shields.io/badge/Pull%20Shark-Bronze-CD7F32?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark Bronze achievement"/>
+  <img src="https://img.shields.io/badge/GitHub-Quickdraw-0f8fd9?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw achievement"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/tharukakaru?tab=achievements">
+    <img src="https://img.shields.io/badge/View%20All-Achievements-302b63?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub achievements"/>
+  </a>
+</p>
+
+---
+
+## Connect With Me
+
 <p align="center">
   <a href="mailto:tharukakarunarathne60@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact%20Me-0f8fd9?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -205,10 +323,18 @@ GitHub Stats
   <a href="https://twitter.com/">
     <img src="https://img.shields.io/badge/Twitter-Follow-0f8fd9?style=for-the-badge&logo=twitter&logoColor=white" />
   </a>
-</p><p align="center">
+</p>
+
+---
+
+<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+profile+;Building+cool+things+with+code+;Designing+experiences+that+feel+alive+;Always+learning.+Always+creating." alt="motion text" />
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer&text=See%20You%20Again!&fontSize=28&fontColor=ffffff&animation=fadeIn" />
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="180" alt="laptop animation" />
 </p>
