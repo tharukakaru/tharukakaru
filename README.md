@@ -27,14 +27,13 @@
 - Passionate about **full-stack development, UI/UX, AI, and agentic applications**
 - Always learning and experimenting with **modern frameworks, cloud tools, and intelligent systems**
 - I enjoy building products that are both **beautiful** and **useful**
-- Currently exploring **LLMs, RAG, conversational AI, and local inference**
-- Interested in **AI engineering, software architecture, and open-source development**
 - 🇱🇰 Based in **Sri Lanka**
 - Reach me at **tharukakarunarathne60@gmail.com**
 
 <br clear="right"/>
 
 ---
+
 
 ## What I’m Into
 
@@ -44,9 +43,6 @@
   <img src="https://img.shields.io/badge/AI-Agentic%20Apps-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cloud-Engineering-0f8fd9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open%20Source-Building-0f8fd9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM-Engineering-302b63?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-Intelligent%20Retrieval-0f8fd9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/NLP-Language%20AI-302b63?style=for-the-badge" />
 </p>
 
 ---
@@ -150,101 +146,33 @@
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
   <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
   <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-  <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a>
+  <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a>
   <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a>
   <a href="https://vuepress.vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/AliasIO/wappalyzer/master/src/drivers/webextension/images/icons/VuePress.svg" alt="vuepress" width="40" height="40"/> </a>
   <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a>
   <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a>
   <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a>
-  <a href="https://fastapi.tiangolo.com/"><img src="https://cdn.simpleicons.org/fastapi/0F8FD9" alt="FastAPI" height="40" /></a>
-  <a href="https://streamlit.io/"><img src="https://cdn.simpleicons.org/streamlit/0F8FD9" alt="Streamlit" height="40" /></a>
-  <a href="https://numpy.org/"><img src="https://cdn.simpleicons.org/numpy/0F8FD9" alt="NumPy" height="40" /></a>
-  <a href="https://sqlite.org/"><img src="https://cdn.simpleicons.org/sqlite/0F8FD9" alt="SQLite" height="40" /></a>
-  <a href="https://ollama.com/"><img src="https://cdn.simpleicons.org/ollama/0F8FD9" alt="Ollama" height="40" /></a>
-  <a href="https://huggingface.co/"><img src="https://cdn.simpleicons.org/huggingface/0F8FD9" alt="Hugging Face" height="40" /></a>
-  <a href="https://github.com/features/actions"><img src="https://cdn.simpleicons.org/githubactions/0F8FD9" alt="GitHub Actions" height="40" /></a>
-  <a href="https://docs.pydantic.dev/"><img src="https://cdn.simpleicons.org/pydantic/0F8FD9" alt="Pydantic" height="40" /></a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/QwenLM/Qwen2.5"><img src="https://img.shields.io/badge/Qwen-0f8fd9?style=for-the-badge" alt="Qwen" /></a>
-  <a href="https://www.sbert.net/"><img src="https://img.shields.io/badge/Sentence%20Transformers-302b63?style=for-the-badge" alt="Sentence Transformers" /></a>
-  <a href="https://github.com/SYSTRAN/faster-whisper"><img src="https://img.shields.io/badge/Faster%20Whisper-0f8fd9?style=for-the-badge" alt="Faster Whisper" /></a>
-  <a href="https://github.com/PyAV-Org/PyAV"><img src="https://img.shields.io/badge/PyAV-302b63?style=for-the-badge" alt="PyAV" /></a>
-  <a href="https://pypi.org/project/pyttsx3/"><img src="https://img.shields.io/badge/pyttsx3-0f8fd9?style=for-the-badge" alt="pyttsx3" /></a>
-  <a href="https://www.uvicorn.org/"><img src="https://img.shields.io/badge/Uvicorn-302b63?style=for-the-badge" alt="Uvicorn" /></a>
-  <a href="https://learn.microsoft.com/powershell/"><img src="https://img.shields.io/badge/PowerShell-0f8fd9?style=for-the-badge" alt="PowerShell" /></a>
-</p>
-
----
-
-## Engineering Focus
-
-<p align="center">
-  <img src="https://img.shields.io/badge/RAG-Hybrid%20Retrieval-0f8fd9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Agents-Tool%20Execution-302b63?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Voice-ASR%20%2B%20TTS-0f8fd9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/NLP-Sinhala-302b63?style=for-the-badge"/>
-</p>
-
-<table>
-  <tr>
-    <th>Area</th>
-    <th>Current Project Work</th>
-  </tr>
-  <tr>
-    <td>AI Systems</td>
-    <td>Local LLM inference, embeddings, retrieval and evaluation</td>
-  </tr>
-  <tr>
-    <td>Software Engineering</td>
-    <td>REST APIs, automated testing, CI and documentation</td>
-  </tr>
-  <tr>
-    <td>User Experience</td>
-    <td>Interactive dashboards and conversational interfaces</td>
-  </tr>
-  <tr>
-    <td>Language Technology</td>
-    <td>Unicode normalization, Sinhala NLP, speech processing and experimental multilingual AI</td>
-  </tr>
-  <tr>
-    <td>Model Evaluation</td>
-    <td>Task accuracy, response latency, token throughput and structured output validation</td>
-  </tr>
-  <tr>
-    <td>Data Engineering</td>
-    <td>Document processing, semantic embeddings and persistent vector indexing</td>
-  </tr>
-</table>
 
 ---
 
 ## GitHub Stats
 
 <div align="center">
-  <img height="170" src="./profile/stats.svg" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharukakaru&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tharukakaru&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharukakaru&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=tharukakaru&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=tharukakaru&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
 
-## GitHub Achievements
+## Contribution Graph
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub-YOLO-DA70D6?style=for-the-badge&logo=github&logoColor=white" alt="YOLO achievement"/>
-  <img src="https://img.shields.io/badge/Pull%20Shark-Bronze-CD7F32?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark Bronze achievement"/>
-  <img src="https://img.shields.io/badge/GitHub-Quickdraw-0f8fd9?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw achievement"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/tharukakaru?tab=achievements">
-    <img src="https://img.shields.io/badge/View%20All-Achievements-302b63?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub achievements"/>
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tharukakaru&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 </p>
 
 ---
