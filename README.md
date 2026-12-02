@@ -51,50 +51,6 @@
 
 ---
 
-## Featured AI Engineering Projects
-
-## Local AI Engineering Lab
-
-```mermaid
-flowchart LR
-    A[Text / PDF / Audio] --> B[Preprocessing]
-    B --> C[Embeddings / Speech Recognition]
-    C --> D[Retrieval / Local LLM]
-    D --> E[Response / Tool Execution]
-    E --> F[Evaluation / Interface]
-
-    classDef blue fill:#152438,stroke:#0f8fd9,color:#ffffff
-    class A,B,C,D,E,F blue
-```
-
-Conceptual overview of the workflows explored across my projects; not a single integrated deployed system.
-
-### Local LLM Benchmark
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Demo%20Accuracy-75%25-0f8fd9?style=for-the-badge" alt="75 percent on demo tasks" />
-  <img src="https://img.shields.io/badge/Mean%20Latency-102.39%20ms-302b63?style=for-the-badge" alt="Mean latency" />
-  <img src="https://img.shields.io/badge/Generation-148.49%20tokens%2Fs-0f8fd9?style=for-the-badge" alt="Generation speed" />
-  <img src="https://img.shields.io/badge/Tasks%20Passed-6%2F8-302b63?style=for-the-badge" />
-</p>
-
-| Benchmark | Result |
-| --- | --- |
-| Model | Qwen 2.5 1.5B |
-| Inference Engine | Ollama |
-| Demonstration Tasks | 8 |
-| Tasks Passed | 6 |
-| Task Accuracy | 75% |
-| Average Response Latency | 102.39 ms |
-| Mean Generation Throughput | 148.49 tokens/sec |
-
-Measured in one local LLM Evaluation Lab run. These results represent a small demonstration benchmark, not general model accuracy or production performance.
-
-- Currently exploring retrieval-augmented generation, agentic workflows, speech AI, model evaluation and Sinhala NLP.
-- Engineering interests include reproducible tests, local inference, usable interfaces and API design.
-
----
-
 ## Languages and Tools
 
 <p align="center">
