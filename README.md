@@ -53,24 +53,6 @@
 
 ## Featured AI Engineering Projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Portfolio-7%20Projects-0f8fd9?style=for-the-badge&logo=github&logoColor=white" alt="Seven AI projects" />
-  <img src="https://img.shields.io/badge/Inference-Local-302b63?style=for-the-badge" alt="Local inference" />
-  <img src="https://img.shields.io/badge/Development-Experimental-0f8fd9?style=for-the-badge" alt="Experimental" />
-</p>
-
-| Project | Engineering Focus | Release | CI |
-| --- | --- | --- | --- |
-| [Neural RAG Engine](https://github.com/tharukakaru/neural-rag-engine) | Hybrid retrieval, PDF processing and local question answering | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/neural-rag-engine/releases) | [![CI](https://github.com/tharukakaru/neural-rag-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/neural-rag-engine/actions) |
-| [Autonomous AI Agents](https://github.com/tharukakaru/autonomous-ai-agents) | Task planning, tool execution and SQLite history | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/autonomous-ai-agents/releases) | [![CI](https://github.com/tharukakaru/autonomous-ai-agents/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/autonomous-ai-agents/actions) |
-| [Neural Voice Engine](https://github.com/tharukakaru/neural-voice-engine) | Speech recognition, conversational AI and system speech synthesis | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/neural-voice-engine/releases) | [![CI](https://github.com/tharukakaru/neural-voice-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/neural-voice-engine/actions) |
-| [LLM Evaluation Lab](https://github.com/tharukakaru/llm-evaluation-lab) | Model evaluation, latency and generation throughput | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/llm-evaluation-lab/releases) | [![CI](https://github.com/tharukakaru/llm-evaluation-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/llm-evaluation-lab/actions) |
-| [Vector Search Engine](https://github.com/tharukakaru/vector-search-engine) | Transformer embeddings and persistent cosine similarity indexing | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/vector-search-engine/releases) | [![CI](https://github.com/tharukakaru/vector-search-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/vector-search-engine/actions) |
-| [Local AI Inference Server](https://github.com/tharukakaru/local-ai-inference-server) | FastAPI generation, chat and model discovery | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/local-ai-inference-server/releases) | [![CI](https://github.com/tharukakaru/local-ai-inference-server/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/local-ai-inference-server/actions) |
-| [Sinhala AI Toolkit](https://github.com/tharukakaru/sinhala-ai-toolkit) | Unicode text analysis and experimental translation | [![Release](https://img.shields.io/badge/v0.1.0-pre--release-0f8fd9)](https://github.com/tharukakaru/sinhala-ai-toolkit/releases) | [![CI](https://github.com/tharukakaru/sinhala-ai-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/tharukakaru/sinhala-ai-toolkit/actions) |
-
----
-
 ## Local AI Engineering Lab
 
 ```mermaid
